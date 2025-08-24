@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - AGANZE BAMBA Audry</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #0d0d0d;
+      color: #f1f1f1;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #111;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #00ffcc;
+    }
+
+    header .left {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: #00ffcc;
+    }
+
+    header .right img {
+      width: 100px;
+      height: 110px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #00ffcc;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      border-left: 5px solid #00ffcc;
+      padding-left: 10px;
+      margin-bottom: 20px;
+      color: #00ffcc;
+    }
+
+    .card {
+      background: #1a1a1a;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 15px rgba(0, 255, 204, 0.3);
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      color: #f1f1f1;
+    }
+
+    table th, table td {
+      border: 1px solid #00ffcc;
+      padding: 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    table th {
+      background: #111;
+      font-weight: bold;
+      color: #00ffcc;
+    }
+
+    table tr:nth-child(even) {
+      background: #1f1f1f;
+    }
+
+    table tr:nth-child(odd) {
+      background: #262626;
+    }
+
+    /* Barre de contact flottante */
+    .contact-bar {
+      position: fixed;
+      top: 50%;
+      right: 0;
+      transform: translateY(-50%);
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      padding: 10px;
+      background: #111;
+      border-left: 2px solid #00ffcc;
+      border-radius: 10px 0 0 10px;
+      box-shadow: -2px 2px 10px rgba(0,255,204,0.4);
+      z-index: 9999;
+    }
+
+    .contact-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 50px;
+      height: 50px;
+      background: #1a1a1a;
+      border-radius: 50%;
+      border: 1px solid #00ffcc;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .contact-btn:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 10px #00ffcc;
+    }
+
+    .contact-btn img {
+      width: 24px;
+      height: 24px;
+      filter: invert(1);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="left">AGANZE BAMBA Audry</div>
+    <div class="right">
+      <img src="ok.png" alt="Photo de profil">
+    </div>
+  </header>
+
+  <!-- Note descriptive -->
+  <section>
+    <h2>Note descriptive</h2>
+    <div class="card">
+      <p>
+        Chercheur passionné de l’informatique, doté d’une solide expérience en chimie-physique 
+        et enrichi par des parcours en biologie ainsi que dans le domaine de l’environnement.  
+        Mon intérêt pour les sciences techniques et les nouvelles technologies me pousse 
+        constamment à développer mes compétences et à explorer des solutions innovantes.  
+        Je combine rigueur scientifique et créativité, afin de relier mes connaissances 
+        théoriques aux applications pratiques dans différents domaines scientifiques et techniques.
+      </p>
+    </div>
+  </section>
+
+  <!-- Études faites -->
+  <section>
+    <h2>Études faites</h2>
+    <div class="card">
+      <table>
+        <tr>
+          <th>Études</th>
+          <th>Établissement</th>
+          <th>Titre obtenu</th>
+        </tr>
+        <tr>
+          <td>Études primaires</td>
+          <td>S.O.S Herman Gmeiner</td>
+          <td>Certificat de fin d’études primaires avec 85% en 2018</td>
+        </tr>
+        <tr>
+          <td>Études secondaires</td>
+          <td>Collège Alfajiri</td>
+          <td>Diplôme d’État en Sciences avec 75% en 2024</td>
+        </tr>
+        <tr>
+          <td>Études universitaires</td>
+          <td>ULPGL Goma</td>
+          <td>—</td>
+        </tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- Expériences professionnelles -->
+  <section>
+    <h2>Expériences professionnelles</h2>
+    <div class="card">
+      <table>
+        <tr>
+          <th>Année</th>
+          <th>Expériences</th>
+        </tr>
+        <tr>
+          <td>2024</td>
+          <td>Stage et pratique chimique à l’OCC Bukavu : étude des variations du pH et de leur prélèvement dans les aliments et boissons.</td>
+        </tr>
+        <tr>
+          <td>2024</td>
+          <td>Facilitateur dans une formation en Informatique à l’ISTM Bukavu.</td>
+        </tr>
+        <tr>
+          <td>2020 – 2024</td>
+          <td>Travail au secrétariat de l’ISTM Bukavu en tant qu’opérateur de saisie et maintenancier.</td>
+        </tr>
+        <tr>
+          <td>2020</td>
+          <td>Formation en informatique bureautique et de terrain, ainsi qu’en design graphique : Word, Excel, PowerPoint, Publisher, Photoshop, Access, initiation à Internet.</td>
+        </tr>
+        <tr>
+          <td>2019</td>
+          <td>Formation en informatique bureautique (Word et Excel).</td>
+        </tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- Compétences -->
+  <section>
+    <h2>Compétences</h2>
+    <div class="card">
+      <ul>
+        <li>Développement Web (HTML, CSS, JavaScript)</li>
+        <li>Analyse et modélisation en chimie-physique (étude des réactions acide-base, saponification, étude du pH, hydrocarbures)</li>
+        <li>Notions en biologie et environnement</li>
+        <li>Design graphique et secrétariat informatique</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Projets -->
+  <section>
+    <h2>Projets</h2>
+    <div class="card">
+      <ul>
+        <li>Projet environnemental avec l’USAID : <em>"Protection de l’environnement en zone de conflits et guerres"</em></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Barre verticale flottante -->
+  <div class="contact-bar">
+    <a href="mailto:audryabapro@gmail.com" target="_blank" class="contact-btn">
+      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/gmail.svg" alt="Gmail">
+    </a>
+    <a href="https://wa.me/838799014" target="_blank" class="contact-btn">
+      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/whatsapp.svg" alt="WhatsApp">
+    </a>
+    <a href="https://www.instagram.com/abapro0804/?igsh=YzljYTk1ODg3Zg%3D%3D" target="_blank" class="contact-btn">
+      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram">
+    </a>
+    <a href="https://facebook.com/tonprofil" target="_blank" class="contact-btn">
+      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook">
+    </a>
+  </div>
+</body>
+</html>
+
